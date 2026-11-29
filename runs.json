@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28 03:09",
+  "updated": "2026-11-29 03:08",
   "runs": [
+    {
+      "date": "2026-11-29",
+      "found": 29,
+      "new": 3,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar). Re-verificadas 23 de Workana por fetch desde la pestaña (todas abren y siguen abiertas) y JOBY sigue en el listado de LinkedIn; KOVA y la clínica de Chiletrabajos no se reabrieron y quedan sin tocar. Workana FUNCIONÓ con ?language=es&query=<consulta> (community manager, redes sociales, meta ads, relaciones publicas, branding; el listado .project-item trae antigüedad, propuestas y rango en USD tras esperar 2,5 s; los listados no se pueden obtener por fetch, solo navegando). LinkedIn FUNCIONÓ con keywords=redes sociales part time + geoId=104621616 + f_TPR=r604800 (cabecera Chile, 37 resultados, la mayoría prácticas, cargos presenciales o jornada completa; nada nuevo adecuado). Fichas abiertas: 3 nuevas incluidas. Descartes: especialista Kommo CRM, gestión de WhatsApp y atención al cliente, recuperación de perfiles, estrategia de marketing para negocio con presupuesto menor a USD 50, community manager integral con menos de USD 15, diseñadores gráficos y de identidad, editores de video, estratega de viralización de videos musicales, Meta Ads con 38 a 80 propuestas o fuera de perfil, docente media buyer, gestor cultural híbrido en otro país, representante y periodista en CDMX, SEO outreach, customer success con inglés avanzado. Nube (WebSearch), Laborum, Computrabajo, Chiletrabajos, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
     {
       "date": "2026-11-28",
       "found": 26,
