@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-29 03:08",
+  "updated": "2026-11-30 03:08",
   "runs": [
+    {
+      "date": "2026-11-30",
+      "found": 32,
+      "new": 3,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar). Re-verificadas 20 de 29 vigentes: 19 de Workana abren por fetch desde la pestaña y siguen abiertas, una (marca personal de consultora) devolvió 403 y quedó sin tocar; JOBY sigue en el listado de LinkedIn; KOVA y la clínica de Chiletrabajos no se reabrieron. Workana FUNCIONÓ con ?language=es&query=<consulta> (community manager, redes sociales, relaciones publicas, meta ads; el listado .project-item trae antigüedad, propuestas y rango en USD tras esperar unos 2,8 s). LinkedIn FUNCIONÓ con keywords=community manager remoto + geoId=104621616 + f_TPR=r604800 (cabecera Chile, 21 resultados aproximados; tras cargar se redirige a /jobs/search-results/; la mayoría prácticas, cargos presenciales o de jornada completa; el único freelance, de participación ciudadana en terreno con perfil de trabajo social, no encaja). Fichas abiertas: 4 de Workana (3 incluidas). Descartes: community manager integral con USD 15, automatización de respuestas, comunidad en Skool, identidad de marca con 47 propuestas, sitio web para pastelería con 85 propuestas, granja de bots, editores de video y contenido audiovisual, creativos de Meta Ads con tarifa de USD 15 a 45, media buyer de Meta y Google Ads, Meta Ads internacional con 38 propuestas, gestor cultural híbrido, representante y periodista en CDMX, especialista de marketing con 76 propuestas, customer success con inglés avanzado, SEO outreach. Nube (WebSearch), Laborum, Computrabajo, Chiletrabajos, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
     {
       "date": "2026-11-29",
       "found": 29,
