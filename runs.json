@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-30 03:08",
+  "updated": "2026-12-01 03:07",
   "runs": [
+    {
+      "date": "2026-12-01",
+      "found": 33,
+      "new": 2,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (Browser 1, elegido por ser el primero de la lista; pestaña cerrada al terminar). Re-verificadas 18 de Workana por fetch desde la pestaña: 17 abren y siguen abiertas, la de marca personal de consultora devolvió 403 (sin tocar) y la de zapatillas devuelve 404 (cerrada). KOVA, JOBY y la clínica de Chiletrabajos no se reabrieron. Workana FUNCIONÓ con ?language=es&query=<consulta> (community manager, redes sociales; el listado .project-item trae antigüedad, propuestas y rango en USD tras esperar unos 2,8 s). LinkedIn FALLÓ: la URL con keywords, geoId=104621616 y f_TPR=r604800 redirige a authwall de registro sin sesión iniciada. Fichas abiertas: 6 de Workana (2 incluidas). Descartes: administración web con venta de cursos y edición de reels, social selling en LinkedIn, social media para captación de clientes con USD 50, contenido de maquillaje con orientación a ventas por USD 50, asistente virtual de atención al cliente con 84 propuestas, tipsters de pronósticos, identidad de marca con 71 propuestas, editores de video, actor para contenido. Nube (WebSearch), Laborum, Computrabajo, Chiletrabajos, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
     {
       "date": "2026-11-30",
       "found": 32,
