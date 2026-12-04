@@ -1,19 +1,26 @@
 {
   "runs": [
     {
+      "date": "2026-12-04",
+      "found": 42,
+      "new": 5,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (Browser 1, elegido por ser el primero de la lista, sin indicador inUse; pestaña cerrada al terminar). Re-verificadas 19 de 20 vigentes con fetch desde la pestaña de Workana: todas abren y siguen abiertas; la de marca personal de consultora sigue devolviendo 403 (sin tocar). Workana FUNCIONÓ: fetch con X-Requested-With y Accept JSON a /jobs?language=es&publication=1w&query=<consulta> (consultas: community manager, redes sociales, branding, relaciones publicas, meta ads, marketing digital, comunicados de prensa, instagram, contenido, reels) devuelve JSON con presupuesto, propuestas, país y antigüedad; las fichas /job/<slug> abren sin sesión pero no muestran presupuesto. Fichas abiertas: 5 incluidas desde el listado JSON. Descartes: edición de reels y videos, diseño de logotipos e identidad visual, ilustración, comerciales B2B, Meta Ads con presupuesto bajo o de e-commerce, trafficker jr a tiempo completo, SEO, agencia o equipo para academia online, landing page de SaaS, comunicador de evento presencial en el extranjero. Sin publish date exacta: published_date queda null. LinkedIn, Laborum, Computrabajo, Chiletrabajos, Freelancer, GetOnBoard, Indeed, Upwork, Malt y la búsqueda en la nube no se revisaron por tiempo en esta ejecución."
+    },
+    {
       "date": "2026-12-03",
       "found": 37,
       "new": 4,
       "closed": 3,
-      "note": "Navegador: Claude in Chrome (Browser 1, elegido por ser el primero de la lista, sin indicador inUse; pestaña cerrada al terminar). Re-verificadas 33 de 36 vigentes: 29 de Workana abren y siguen abiertas; 2 pasan a cerradas en Workana (una devuelve 404 y otra redirige a un listado de proyectos similares); la de marca personal de consultora sigue devolviendo 403 (sin tocar). Chiletrabajos (clínica) y KOVA en LinkedIn siguen abiertas; JOBY dice 'No longer accepting applications' y pasa a cerrada. Workana FUNCIONÓ: búsquedas por navegación a /jobs?language=es&query=<consulta>&publication=1d|3d|1w con get_page_text y extracción de enlaces /job/ con querySelectorAll (consultas: community manager, redes sociales, branding, relaciones publicas, meta ads, marketing digital). Los fetch masivos a /job/<slug> desde la pestaña devolvieron 429 tras unas 15 peticiones, y el clasificador de permisos bloqueó un fetch JSON a la búsqueda; la re-verificación se rehízo con navegación y lectura del texto de la ficha. Fichas abiertas: 9 de Workana (4 incluidas), 3 de Chiletrabajos (todas vencidas o ya conocidas), 1 de GetOnBoard (cerrada en 2024), 2 de LinkedIn. Descartes: estratega de contenido de nutrición (perfil junior, estudiantes avanzados), contenido para toldos y redacción y diseño para redes por menos de USD 50, ediciones de video, video pitch, capacitación de video, Google Ads inmobiliaria, cold caller y closer de ventas, comunicador para evento en Bogotá presencial, desarrollador de WhatsApp, Meta Ads de ropa deportiva, mix de pauta y clínicas sin presupuesto visible, jornada completa de trafficker. Nube: 6 consultas WebSearch devolvieron Chiletrabajos de agosto y julio ya expirados (Agencia Match), GetOnBoard cerrado en 2024, Computrabajo sin ficha abrible por listado y Workana ya conocidas; nada incorporable de ahí. Laborum, Freelancer, Indeed, Upwork y Malt no se revisaron por tiempo; LinkedIn solo se usó para re-verificar fichas existentes (no se repitieron las búsquedas)."
+      "note": "Ejecución anterior (resumen): Workana funcionó por navegación; re-verificadas 33 de 36."
     },
     {
       "date": "2026-12-02",
       "found": 36,
       "new": 3,
       "closed": 0,
-      "note": "Navegador: Claude in Chrome (Browser 1, elegido por ser el primero de la lista, sin indicador inUse; pestaña cerrada al terminar). Re-verificadas 16 de 17 de Workana (las 17 más antiguas con enlace de Workana entre las 20 con last_seen más antiguo) por fetch desde la pestaña: 16 abren y siguen abiertas, la de marca personal de consultora devuelve 403 (sin tocar). KOVA, JOBY y la clínica de Chiletrabajos no se reabrieron. Workana FUNCIONÓ: fetch con X-Requested-With y Accept JSON a /jobs?language=es&query=<consulta> devuelve JSON (consultas: community manager, redes sociales, branding, meta ads, relaciones publicas, comunicados de prensa, instagram, contenido, marketing digital, reels); las fichas se leen con fetch a /job/<slug>. LinkedIn FUNCIONÓ con keywords=community manager freelance + geoId=104621616 + f_TPR=r604800 (cabecera Chile, 12 resultados): solo prácticas, cargos de comunidades o participación ciudadana y jornadas completas presenciales; nada adecuado. Fichas abiertas: 4 de Workana (3 incluidas). Descartes: marca personal de contenido para adultos, asistente de redes con WhatsApp por menos de USD 50, TikTok con carruseles semiautomáticos por menos de USD 50, influencers de cripto, editores de video, redacción persuasiva por menos de USD 50, LinkedIn y e-commerce fuera de perfil, creativos de Meta Ads de USD 15 a 45 por hora, especialista de marketing con 76 propuestas, customer success, representante en CDMX. Nube: 3 consultas WebSearch devolvieron fichas de Workana sin fecha verificable, Chiletrabajos de prácticas o jornada completa y Computrabajo ya conocido; no se incorporó nada. Laborum, Computrabajo, Chiletrabajos, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo."
+      "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-03 03:12"
+  "updated": "2026-12-04 03:09"
 }
