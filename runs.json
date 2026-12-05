@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-05",
+      "found": 43,
+      "new": 1,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (única pestaña, cerrada al terminar). Re-verificadas 19 vigentes (17 de Workana por fetch de ficha, 1 de LinkedIn y 1 de Chiletrabajos por navegación): todas abren y siguen abiertas; la de marca personal de consultora sigue en 403 (sin tocar). Workana: el fetch JSON a /jobs funcionó al inicio pero tras unas 30 consultas seguidas Cloudflare devolvió 429 (Just a moment); se recuperó navegando a la página de búsqueda y extrayendo .project-item del DOM (consultas: community manager, redes sociales, relaciones publicas, branding, meta ads; 1 página cada una). Las fichas /job/<slug> abren por fetch, pero con el slug completo (truncarlo da 404). LinkedIn: búsqueda 'community manager freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 13 resultados, todos de jornada completa, prácticas o fuera de perfil, ninguno incluido. Nube: 2 consultas WebSearch devolvieron fichas antiguas de Chiletrabajos y Workana en 'Evaluando propuestas' (no verificadas, descartadas). Descartes Workana: gastronomía (presencial en Ciudad de México), Meta Ads con presupuesto bajo, de resultados o de tiempo completo, diseño gráfico, logotipos y packaging, ilustración, edición de video, comerciales B2B, contenido en inglés, ya existentes. Laborum, Computrabajo, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo. Retiradas por regla de vencimiento (1): cliente-en-workana-chile-busqueda-de-productor-de-marketing-influencers-en-santiago-remoto-o-presencial-en-santiago."
+    },
+    {
       "date": "2026-12-04",
       "found": 42,
       "new": 5,
@@ -22,5 +29,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-04 03:09"
+  "updated": "2026-12-05 03:11"
 }
