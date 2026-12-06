@@ -21,7 +21,7 @@ SECTORS = ["redes-sociales", "marca-contenido", "pauta-digital", "prensa-rrpp", 
 MODALIDADES = ["remoto", "hibrido", "presencial"]
 TIPOS = [None, "proyecto", "recurrente", "part-time"]
 FIELDS = ["title", "company", "location", "modalidad", "sector", "tipo", "salary",
-          "source", "url", "published_date", "deadline", "note"]
+          "source", "url", "published_date", "deadline", "note", "pais"]
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 STALE_DAYS = 14   # los proyectos freelance se adjudican rápido
 
@@ -34,6 +34,7 @@ def slug(*parts):
 
 def check(job):
     job.setdefault("tipo", None)
+    job.setdefault("pais", None)   # país desde donde se publica la oferta (cliente); null si no se sabe
     for f in FIELDS:
         if f not in job:
             sys.exit(f"Falta el campo {f} en: {job.get('title')}")
@@ -43,6 +44,8 @@ def check(job):
         sys.exit(f"modalidad inválida: {job['modalidad']}")
     if job["tipo"] not in TIPOS:
         sys.exit(f"tipo inválido: {job['tipo']}")
+    if job["pais"] is not None and not str(job["pais"]).strip():
+        sys.exit(f"pais debe ser un nombre de país o null: {job['title']}")
     if not str(job["url"]).startswith("http"):
         sys.exit(f"url inválida: {job['url']}")
     for f in ("published_date", "deadline"):
@@ -94,7 +97,7 @@ def main():
         if i in by_id:
             by_id[i]["last_seen"] = today
             continue
-        job = {"id": i, **{f: nj[f] for f in FIELDS},
+        job = {"id": i, **{f: nj.get(f) for f in FIELDS},
                "first_seen": today, "last_seen": today, "status": "new"}
         jobs.append(job)
         by_id[i] = job
