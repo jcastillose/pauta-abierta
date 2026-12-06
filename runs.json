@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-06",
+      "found": 46,
+      "new": 3,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (única pestaña, cerrada al terminar). Re-verificadas 24 vigentes (22 de Workana por fetch de ficha, 1 de LinkedIn y 1 de Chiletrabajos por navegación): todas abren y ninguna declara cierre; la de marca personal de consultora sigue en 403 y no se tocó. Workana: el fetch JSON a /jobs?language=es&publication=1w&query=<consulta> funcionó con 12 consultas (community manager, redes sociales, relaciones publicas, branding, meta ads, comunicados de prensa, marketing digital, instagram, eventos, reels, canva, prensa): 57 propuestas no registradas; se abrieron 8 fichas y se incluyeron 3. La etiqueta 'Evaluando propuestas' aparece en todas las fichas abiertas, no sirve como indicador de cierre. Descartes Workana: edición de video y reels, diseño gráfico, logotipos y packaging, desarrollo de apps, ventas y comerciales B2B, Meta Ads con presupuesto bajo, marca personal de influencer, telemedicina de salud, SMM con edición audiovisual avanzada y kit gráfico con muchas propuestas. LinkedIn: 'social media freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 35 resultados, todos de jornada completa, prácticas, presenciales fuera de la RM o de agencia, ninguno incluido. Nube: 2 consultas WebSearch devolvieron fichas viejas (Get on Board de 2024 cerrada) y listados de Computrabajo no verificables, descartados. Laborum, Computrabajo, Freelancer, Indeed, Upwork y Malt no se revisaron por tiempo. Retiradas por regla de vencimiento (1): cliente-en-workana-panama-buscamos-media-buyer-trafficker-digital-meta-ads-y-whatsapp-remoto-panama."
+    },
+    {
       "date": "2026-12-05",
       "found": 43,
       "new": 1,
@@ -29,5 +36,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-05 03:11"
+  "updated": "2026-12-06 03:08"
 }
