@@ -2,6 +2,13 @@
   "runs": [
     {
       "date": "2026-12-06",
+      "found": 48,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar). Re-verificadas 19 vigentes de Workana por fetch de ficha: todas abren y ninguna declara cierre; la de marca personal de consultora sigue en 403 y no se tocó. Workana: fetch JSON a /jobs?language=es&publication=1w&query=<consulta> funcionó con 16 consultas x 2 páginas (134 propuestas únicas, 54 no registradas tras filtro); se leyeron 8 descripciones y se incluyeron 2. Descartes: asesoría de e-commerce con Google Ads como eje (Chile, CLP 280.000), creador de contenido presencial en CDMX, marca de influencer, telemedicina, LinkedIn con ghostwriting y social selling, edición de video, diseño gráfico, traducción, datos, ventas. LinkedIn: 'relaciones públicas freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 11 resultados, todos de jornada completa, prácticas o presenciales; ninguno incluido. Re-verificadas por navegación la ficha de LinkedIn y la de Chiletrabajos: siguen abiertas. Nube: 2 WebSearch devolvieron fichas de Chiletrabajos; leídas 3 (full-time presencial, part-time de clínica publicada hace 26 días y part-time de moda publicada hace 56 días), descartadas por antigüedad o jornada, una no abrió. Laborum, Computrabajo, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
+    {
+      "date": "2026-12-06",
       "found": 46,
       "new": 3,
       "closed": 0,
@@ -36,5 +43,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-06 03:08"
+  "updated": "2026-12-06 11:44"
 }
