@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-07",
+      "found": 49,
+      "new": 1,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar). Re-verificadas 21 vigentes (19 de Workana por fetch de ficha, 1 de LinkedIn y 1 de Chiletrabajos por navegación): todas abren y siguen abiertas; la de marca personal de consultora sigue en 403 y no se tocó. Workana: fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 14 consultas x 2 páginas (108 propuestas, 29 no registradas); se leyeron 5 descripciones y se incluyó 1. Descartes: revista online con Photoshop e Illustrator como requisito, SMM de adquisición y automatización de mensajería con presupuesto menor a USD 50, edición de video y reels, diseño gráfico y packaging, ventas y comerciales B2B, asistentes de atención al cliente, comunicador presencial en España, rediseño gráfico de perfil de salud. LinkedIn: 'community manager remoto' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 29 resultados, todos de jornada completa, prácticas, presenciales o de agencia; ninguno incluido. Laborum, Computrabajo, Freelancer, GetOnBoard, Indeed, Upwork, Malt y la búsqueda en la nube no se revisaron por tiempo."
+    },
+    {
       "date": "2026-12-06",
       "found": 48,
       "new": 2,
@@ -43,5 +50,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-06 11:44"
+  "updated": "2026-12-07 03:07"
 }
