@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-08",
+      "found": 51,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar). Re-verificadas 19 vigentes de Workana por fetch de ficha: todas abren y ninguna declara cierre; la de marca personal de consultora sigue en 403 y no se tocó. Workana: fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 14 consultas x 2 páginas (109 propuestas únicas); se leyeron descripciones de 5 candidatas y se incluyeron 2. Descartes: sponsorship deportivo (ventas), edición de video y reels, diseño gráfico y flyers, Meta y Google Ads de e-commerce o presupuesto bajo, comerciales y setters, asistente de atención al cliente, automatización de mensajería, desarrollo SaaS. LinkedIn: 'community manager part time' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 14 resultados, todos prácticas, jornada completa, presenciales fuera de la RM o de otro perfil; ninguno incluido. Nube: 2 WebSearch (community manager freelance Chile, relacionista pública part-time Santiago) devolvieron fichas de Workana en 'Evaluando propuestas' y Chiletrabajos; la ficha 3877092 de Chiletrabajos está expirada (agosto) y se descartó; el resto no se verificó. Laborum, Computrabajo, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
+    {
       "date": "2026-12-07",
       "found": 49,
       "new": 1,
@@ -50,5 +57,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-07 03:07"
+  "updated": "2026-12-08 03:07"
 }
