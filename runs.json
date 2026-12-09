@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-09",
+      "found": 53,
+      "new": 4,
+      "closed": 2,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar). Re-verificadas 20 de las vigentes más antiguas: 17 de Workana por fetch de ficha abren y siguen abiertas; 2 de Workana (Uruguay, estrategia de redes y community manager de X) devuelven 404 con slug completo y pasan a cerradas; la de marca personal de consultora sigue en 403 y no se tocó; LinkedIn (KOVA Corp) y Chiletrabajos (clínica dental, 200000, publicada 2026-11-18) siguen abiertas. Workana: fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 8 consultas x 2 páginas (78 propuestas, 72 no registradas) y luego Cloudflare devolvió HTML/429 (contenido, estrategia digital, copywriting no se leyeron); se leyeron descripciones de 7 candidatas y se incluyeron 4 (las fichas nuevas se verificaron por aparecer en el listado en vivo, el fetch de ficha ya daba 429). Descartes: marketing y e-commerce con Google Ads y resultados (Chile, USD 250-500), edición de video y reels, diseño gráfico, logotipos e identidad visual, Google Ads, trafficker, ventas, closers y setters, atención al cliente, desarrollo de apps y chatbots, UGC. LinkedIn: 'community manager freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 7 resultados, todos jornada completa, presenciales, otro perfil o de organismos internacionales; ninguno incluido. Nube, Laborum, Computrabajo, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo. Retiradas por regla de vencimiento (1): cliente-en-workana-hallazgo-zapatillas-importadas-community-manager-y-editor-de-contenido-para-redes-sociales-de-marca-d."
+    },
+    {
       "date": "2026-12-08",
       "found": 51,
       "new": 2,
@@ -57,5 +64,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-08 03:07"
+  "updated": "2026-12-09 03:07"
 }
