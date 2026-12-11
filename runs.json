@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-11",
+      "found": 58,
+      "new": 4,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; sin necesidad de abrir Chrome). Re-verificadas las 20 vigentes más antiguas de Workana por fetch de ficha: todas devuelven 200 y ninguna declara cierre. Workana: fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 16 consultas x 2 páginas (93 propuestas no registradas); filtradas por título y presupuesto, se leyeron las fichas de 8 candidatas y se incluyeron 4, con fecha exacta de publicación tomada de la ficha. Descartes: contenido para modelos, Barcelona presencial, producción de 30 reels al mes, creative strategist de tiempo completo, marca personal con presupuesto bajo, edición de video, diseño gráfico, desarrollo y automatización, ventas y representantes comerciales, asistente de atención al cliente, Meta Ads de e-commerce y presupuesto menor a USD 50. LinkedIn: 'community manager part time' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 14 resultados, todos prácticas, jornada completa, presenciales o de agencia (se abrió la ficha de un community manager de agencia en la RM remoto: cargo de equipo sin indicación de jornada parcial, descartado); ninguno incluido. Nube: 6 WebSearch (community manager freelance Chile remoto, gestión de redes por proyecto remoto, relacionadora pública part-time Santiago, meta ads freelance español, comunicaciones ONG consultoría Chile, social media manager medio tiempo Santiago) devolvieron fichas de Workana en 'Evaluando propuestas' sin fecha, IDs antiguos de Chiletrabajos y listados de Computrabajo; la ficha de Computrabajo 'Community Manager Freelance' redirige a un listado (expirada). Laborum, Freelancer, GetOnBoard, Chiletrabajos, Indeed, Upwork y Malt no se revisaron por tiempo. Retiradas por regla de vencimiento (3): cliente-en-workana-gestion-y-estrategia-de-contenido-para-redes-sociales-de-negocios-remoto, joby-group-part-time-kol-influencer-marketing-specialist-remote-remoto-chile, cliente-en-workana-estrategia-de-marketing-digital-para-terapeuta-holistica-atraccion-de-clientes-y-venta-de-talleres-re."
+    },
+    {
       "date": "2026-12-10",
       "found": 54,
       "new": 2,
@@ -71,5 +78,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-10 03:07"
+  "updated": "2026-12-11 03:08"
 }
