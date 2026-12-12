@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-12",
+      "found": 60,
+      "new": 3,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (Browser 1, elegido por ser el primero de la lista sin indicador inUse; una pestaña, cerrada al terminar). Re-verificadas 20 vigentes de Workana por fetch de ficha (todas 200, sin cierre) más la de LinkedIn (KOVA, abierta, publicada hace 2 semanas); la de Chiletrabajos (clínica dental) sigue abierta pero lleva 24 días publicada (2026-11-18) y pasa a cerrada por la regla de más de 21 días. Workana: fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 14 consultas x 2 páginas (93 propuestas, 80 no registradas); luego las fichas /job/<slug> dieron 429 de Cloudflare, por lo que las 3 incluidas se tomaron del listado en vivo (descripción, presupuesto, país y propuestas), sin fecha exacta. Descartes: video y reels, diseño gráfico y logotipos, desarrollo y automatización, Meta Ads y tráfico de e-commerce, ventas y comerciales, presupuesto menor a USD 50, contenido presencial en Barcelona, responsable de contenido orgánico de escuela online con producción audiovisual, marketing para tienda online chilena orientado a resultados. LinkedIn: 'community manager freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 11 resultados; se abrieron 2 fichas remotas (community manager de agencia y social media de fintech), ambas de jornada completa, descartadas. Chiletrabajos: 'Community Manager - Remoto' (agencia) es full-time indefinido, descartado. Nube: 2 WebSearch devolvieron IDs de Chiletrabajos, fichas de Workana en 'Evaluando propuestas' y listados de Computrabajo; no verificados salvo el de Chiletrabajos. Laborum, Computrabajo, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
+    {
       "date": "2026-12-11",
       "found": 58,
       "new": 4,
@@ -78,5 +85,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-11 03:08"
+  "updated": "2026-12-12 03:08"
 }
