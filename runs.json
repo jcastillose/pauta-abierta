@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-13",
+      "found": 62,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; sin necesidad de abrir Chrome). Re-verificadas las 20 vigentes más antiguas de Workana por fetch de ficha (todas 200, ninguna declara cierre) más la de LinkedIn (KOVA, abierta, ahora figura publicada hace 3 semanas, al límite de los 21 días; se mantiene y se revisará mañana). Workana: fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 12 consultas x 2 páginas (77 propuestas, 66 no registradas); se abrieron las fichas de 4 candidatas y se incluyeron 2 (descripción y presupuesto leídos en la ficha). Descartes: edición de video y reels, UGC, logotipos e identidad visual, diseño gráfico, Google Ads y Meta Ads de e-commerce o presupuesto bajo, desarrollo y automatización, reclutamiento, ventas, presupuesto menor a USD 50, contenido para despacho presencial en Barcelona, escuela online con producción audiovisual. LinkedIn: 'community manager freelance remoto' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 8 resultados (búsqueda aproximada), todos de agencia, híbridos, presenciales o de otro perfil; ninguno incluido. Nube: 6 WebSearch (community manager freelance Chile remoto, gestión de redes por proyecto remoto, relacionadora pública part-time Santiago, meta ads freelance español, comunicaciones ONG consultoría Chile, social media manager media jornada Santiago) devolvieron fichas de Workana en 'Evaluando propuestas' sin fecha, IDs antiguos de Chiletrabajos y listados de Computrabajo; no verificados. Laborum, Computrabajo, Freelancer, GetOnBoard, Chiletrabajos, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
+    {
       "date": "2026-12-12",
       "found": 60,
       "new": 3,
@@ -85,5 +92,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-12 03:08"
+  "updated": "2026-12-13 03:08"
 }
