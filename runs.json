@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-16",
+      "found": 65,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; sin necesidad de abrir Chrome). Re-verificadas 19 de las 20 vigentes más antiguas de Workana por fetch de ficha: 200 sin cierre; la de agencia educativa (Irlanda) devolvió 403 y no se tocó. Workana: fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 14 consultas x 2 páginas (community manager, redes sociales, relaciones publicas, branding, meta ads, comunicados de prensa, marketing digital, instagram, eventos, canva, prensa, contenido, freelance, comunicaciones; sin 429; 111 propuestas únicas); tras filtrar por título y presupuesto se revisaron ~10 candidatas con descripción del listado y se incluyeron 2 (fichas verificadas con 200, sin fecha exacta). Descartes: gestión de cuenta con requisito de base en México, evento de lanzamiento presencial, social media junior para estudiantes, Meta Ads con formación específica, trafficker, edición de video, UGC, diseño, ventas, asistentes de atención al cliente, presupuesto menor a USD 50 y varias ya registradas. LinkedIn: 'community manager freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 10 resultados (búsqueda aproximada), todos presenciales, híbridos, de agencia, prácticas o de otro perfil; ninguno incluido. Nube: 2 WebSearch (community manager freelance Chile remoto, comunicaciones ONG consultoría part-time Santiago) devolvieron IDs antiguos de Chiletrabajos, fichas de Workana en 'Evaluando propuestas' sin fecha, listados de Computrabajo y convocatorias de organismos; no verificados. Laborum, Computrabajo, Freelancer, GetOnBoard, Chiletrabajos, Indeed, Upwork y Malt no se revisaron por tiempo."
+    },
+    {
       "date": "2026-12-15",
       "found": 63,
       "new": 3,
@@ -106,5 +113,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-15 03:08"
+  "updated": "2026-12-16 03:07"
 }
