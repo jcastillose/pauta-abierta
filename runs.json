@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-17",
+      "found": 65,
+      "new": 2,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; no hubo que abrir Chrome). Re-verificadas 19 de las 20 vigentes más antiguas (todas de Workana) por fetch de ficha: 18 siguen en 'Evaluando propuestas' (abiertas) y 1 pasó a 'Trabajando' (cerrada); la de agencia educativa (Irlanda) devolvió 403 y no se tocó. Workana: el fetch JSON a /jobs?language=es&publication=1w&page=<n>&query=<consulta> funcionó con 16 consultas x 2 páginas (93 propuestas no registradas); luego Workana respondió 429 a los fetch de fichas y una navegación mostró una verificación de seguridad que pasó sola tras unos segundos (no se interactuó). Se abrieron 4 fichas por navegación y 2 se incluyeron (frutería y community manager de Chile; fichas sin fecha exacta visible). Descartes: dupla junior con foco en leads, lanzamiento de marca que exige base en México, clínica médica en España (mantenimiento web, WordPress y SEO), estratega creativo de performance, Meta Ads con Google Ads, anuncios políticos en EE. UU., campañas en Austin (posible inglés), community manager bilingüe, diseño gráfico e identidad visual, trafficker, closer y ventas, edición de video, presupuestos menores a USD 50. LinkedIn: 'community manager freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 10 resultados, sin filtros extra; ninguno incluido (híbridos o presenciales fuera de perfil, prácticas, jornada completa o fuera de la Región Metropolitana). Nube: 6 WebSearch (community manager freelance Chile, gestión redes por proyecto, relacionadora pública part-time, meta ads freelance, comunicaciones ONG, eventos freelance Santiago); devolvieron sobre todo fichas de Chiletrabajos y Workana ya vistas. Chiletrabajos 3946515 (community manager remoto, agencia, Santiago) y 3925513 (relacionadora pública) abren pero son Full-time y se descartaron. Indeed, Laborum, Computrabajo, Freelancer, GetOnBoard, Upwork y Malt no se revisaron por tiempo. Retiradas por regla de vencimiento (3): cliente-en-workana-uruguay-estrategia-de-redes-sociales-para-generar-mas-consultas-y-potenciales-clientes-remoto-uruguay, cliente-en-workana-uruguay-community-manager-especialista-en-x-y-participacion-en-debates-remoto-uruguay, cliente-en-workana-estados-unidos-contenido-basado-en-testimonios-de-clientes-remoto-estados-unidos."
+    },
+    {
       "date": "2026-12-16",
       "found": 65,
       "new": 2,
@@ -113,5 +120,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-16 03:07"
+  "updated": "2026-12-17 03:10"
 }
