@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-18",
+      "found": 66,
+      "new": 4,
+      "closed": 3,
+      "note": "Navegador: Claude in Chrome respondió a la primera. Workana: listado /jobs?language=es&query=... carga bien; el fetch en página queda bloqueado por el lector, así que se abrió cada ficha por navegación; hubo un desafío 'Un momento…' que se resolvió solo tras esperar. Re-verificadas 20 propuestas (las de last_seen más antiguo): 17 siguen abiertas; 3 ya no abren en Workana (2 con 'Acceso Rechazado' 403 y 1 con 404) y se marcan cerradas. Nuevas: 3 en Workana (fichas abiertas) y 1 en LinkedIn (búsqueda 'community manager freelance' y 'social media part time remoto', geoId Chile, cabecera Chile, sin filtros extra). Descartadas: estudio de tatuajes en EE.UU. (exige redacción bilingüe inglés), campañas Meta y Google Ads por USD menos de 50 (Google Ads central y pago mínimo), varios de diseño gráfico y edición de video (Photoshop, Illustrator, Premiere), cierre de ventas por WhatsApp, voluntariado de comunicaciones, avisos de LinkedIn de jornada completa o práctica. WebSearch (2 consultas) devolvió fichas Workana ya 'Evaluando propuestas' y avisos de Chiletrabajos y Computrabajo sin fecha ni formato freelance verificable; el enlace de Computrabajo redirigió al listado. No se revisaron Freelancer, GetOnBoard, Laborum, Indeed, Upwork ni Malt por tiempo."
+    },
+    {
       "date": "2026-12-17",
       "found": 65,
       "new": 2,
@@ -120,5 +127,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-17 03:10"
+  "updated": "2026-12-18 03:07"
 }
