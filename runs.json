@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-19",
+      "found": 68,
+      "new": 6,
+      "closed": 4,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; no hubo que abrir Chrome). Workana: listados /jobs?language=es&query=... cargan bien; hubo un desafío 'Un momento…' que se resolvió tras esperar, y una ráfaga de ~24 fetch de listados dio 429 (usar navegación, una búsqueda por vez); las fichas /job/<slug> abren por fetch desde la pestaña de Workana. Re-verificadas 20 propuestas (las de last_seen más antiguo): 16 siguen en 'Evaluando propuestas'; 4 pasaron a 'Trabajando' o 'Finalizado' y se marcan cerradas. Nuevas: 6 en Workana (fichas abiertas; Workana: búsquedas 'community manager' y 'redes sociales'). LinkedIn (geoId Chile, cabecera Chile, sin filtros extra, 'community manager freelance'): 8 resultados, todos de jornada completa, presenciales o fuera de perfil; ninguno incorporado. Descartadas: Paid Media Meta y Google Ads (Google Ads central), edición de video con Premiere/After Effects, podcast con IA, diseño en Illustrator, ayudante administrativo para redes y WhatsApp. No se revisaron Freelancer, GetOnBoard, Laborum, Computrabajo, Chiletrabajos, Indeed, Upwork, Malt ni la búsqueda en la nube por tiempo."
+    },
+    {
       "date": "2026-12-18",
       "found": 66,
       "new": 4,
@@ -127,5 +134,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-18 03:07"
+  "updated": "2026-12-19 03:08"
 }
