@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-20",
+      "found": 70,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; no hubo que abrir Chrome). Workana: listados /jobs?language=es&query=... cargan en la pestaña; por fetch el HTML del listado no trae enlaces en <a> (hay que extraer los slug del HTML o leer el DOM de la página abierta); las fichas /job/<slug> abren por fetch. Re-verificadas las 20 propuestas de last_seen más antiguo: las 20 siguen en 'Evaluando propuestas'. Nuevas: 2 en Workana (búsquedas community manager, redes sociales, branding, meta ads, relaciones públicas, comunicados de prensa, social media, estrategia digital; 11 fichas nuevas abiertas). LinkedIn (geoId Chile, cabecera Chile, 'community manager freelance'): 7 resultados, jornada completa, presenciales o en inglés; ninguno incorporado. WebSearch (2 consultas): devolvió fichas antiguas de Workana (2016, 2017, 2025), GetOnBoard (finalizada 2024) y Chiletrabajos sin fecha verificable; ninguna incorporada. Computrabajo: la búsqueda 'community manager freelance' devolvió 0 ofertas. Descartadas: branding de restaurante y agencia (50 o más propuestas, presupuesto USD 50-250 y diseño visual), atención al cliente en WhatsApp, asistente virtual, creador de contenido con edición de video, publicidad Facebook/TikTok Ads puramente de compra de medios, Google Ads. No se revisaron Freelancer, Laborum, Chiletrabajos (buscador), Indeed, Upwork ni Malt por tiempo. Retiradas por regla de vencimiento (1): clinica-dental-en-providencia-chiletrabajos-clinica-dental-marketing-digital-diseno-y-community-manager-part-time-provid."
+    },
+    {
       "date": "2026-12-19",
       "found": 68,
       "new": 6,
@@ -134,5 +141,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-19 03:08"
+  "updated": "2026-12-20 03:08"
 }
