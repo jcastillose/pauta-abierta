@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-21",
+      "found": 69,
+      "new": 5,
+      "closed": 6,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; no hubo que abrir Chrome). Workana: las fichas /job/<slug> abren por fetch desde una pestaña de workana.com; el fetch de listados dispara el desafío de Cloudflare ('Un momento') y los iframes no cargan, así que los listados se leen navegando (/jobs?language=es&query=...&publication=3d, que funciona; el HTML trae los job como <a href='/job/..'> y el país del cliente aparece en el texto de la tarjeta). Re-verificadas 20 propuestas de last_seen más antiguo: 14 siguen abiertas; cerradas 6: 1 de LinkedIn ('Not currently accepting applications') y 5 de Workana abiertas pero publicadas hace más de 21 días (24-25 nov). Nuevas: 5 en Workana (búsquedas community manager, redes sociales, social media, branding, meta ads, relaciones públicas sin resultados, marketing digital; 9 fichas abiertas). LinkedIn (geoId Chile, cabecera Chile; 'community manager freelance' 11 resultados y 'redes sociales part time' 20): todos jornada completa, prácticas, presenciales o en inglés; ninguno incorporado. No revisadas por tiempo: Freelancer, GetOnBoard, Laborum, Computrabajo, Chiletrabajos, Indeed, Upwork, Malt ni WebSearch. Descartadas: Google Ads como eje (agencia de Madrid), Shopify EE.UU. en inglés, TikTok Ads, anuncios con IA, edición de video, diseño gráfico y branding visual, asistente de comunidad solo para México, plan de marketing de menos de USD 50 sin detalle, promoción de libro en Amazon. Aviso: otras 16 propuestas vigentes sin re-verificar tienen publicación de más de 21 días y se cerrarán en próximas ejecuciones al revisarse."
+    },
+    {
       "date": "2026-12-20",
       "found": 70,
       "new": 2,
@@ -141,5 +148,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-20 03:08"
+  "updated": "2026-12-21 03:10"
 }
