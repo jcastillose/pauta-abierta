@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-22",
+      "found": 67,
+      "new": 4,
+      "closed": 6,
+      "note": "Navegador: Claude in Chrome (una pestaña, cerrada al terminar; no hubo que abrir Chrome). Workana: fichas /job/<slug> abren por fetch desde una página limpia de workana.com (con query string en la URL el lector bloquea el javascript_tool); listados /jobs?language=es&publication=7d&query=<q> leídos navegando y extrayendo hrefs; consultas: community manager, redes sociales, branding, meta ads, relaciones publicas, comunicados de prensa, marketing digital, instagram, estrategia de contenido, copywriting, eventos, reels, canva; 71 fichas abiertas. Re-verificadas 20: 14 siguen abiertas; cerradas 6 (5 publicadas el 19-24 nov, más de 21 días, y 1 ficha que ahora responde 404). Nuevas: 4 en Workana. LinkedIn (geoId Chile, cabecera Chile, 'community manager freelance', 11 resultados): jornada completa, presenciales o en inglés; ninguna incorporada. Laborum 'redes-sociales-freelance': 0 resultados. Chiletrabajos (ficha 3946515 CM remoto, 450.000 full-time) descartada por jornada completa. WebSearch (6 consultas): devolvió fichas antiguas de Chiletrabajos/Computrabajo y Workana; no incorporadas. Descartadas Workana: plan de marketing sector construcción (exige experiencia sectorial), responsable de marketing y desarrollo comercial (perfil de ventas), identidad de marca para cafetería y rebranding/logos (diseño gráfico), edición de video y diseño de imágenes. No revisadas por tiempo: Freelancer, GetOnBoard, Computrabajo, Indeed, Upwork, Malt. Aviso: Bodega del Masaje (publicada 1 dic) cumple 21 días hoy; se cerrará en la próxima verificación. Retiradas por regla de vencimiento (1): kova-corp-especialista-en-marketing-digital-freelance-por-proyecto-remoto-chile."
+    },
+    {
       "date": "2026-12-21",
       "found": 69,
       "new": 5,
@@ -148,5 +155,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-21 03:10"
+  "updated": "2026-12-22 03:09"
 }
