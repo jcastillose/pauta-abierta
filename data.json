@@ -1,7 +1,121 @@
 {
-  "updated": "2026-12-22 03:09",
+  "updated": "2026-12-23 03:09",
   "profile": "Relacionadora pública y licenciada en Relaciones Públicas, con más de 15 años en comunicación estratégica, gestión de redes sociales, contenidos y Reels, pauta en Meta Ads con reportes de KPI, prensa, alianzas con marcas y producción de eventos en los sectores social, corporativo y educativo. Busca proyectos freelance, trabajos por encargo y jornadas parciales, de preferencia remotos. Reside en Santiago.",
   "jobs": [
+    {
+      "id": "cliente-en-workana-chile-gestion-de-redes-sociales-y-edicion-de-video-para-4-marcas-de-restaurantes-remoto-chile",
+      "title": "Gestión de redes sociales y edición de video para 4 marcas de restaurantes",
+      "company": "Cliente en Workana (Chile)",
+      "location": "Remoto, Chile",
+      "modalidad": "remoto",
+      "sector": "redes-sociales",
+      "tipo": "recurrente",
+      "salary": "USD 50 - 100",
+      "source": "Workana",
+      "url": "https://www.workana.com/job/gestion-de-redes-sociales-y-edicion-de-video-para-4-marcas-de-restaurantes",
+      "published_date": "2026-12-22",
+      "deadline": null,
+      "note": "Gestión de 4 restaurantes: 10 videos verticales mensuales por marca (40 al mes), copys y audios en tendencia para Instagram, TikTok y Facebook. Presupuesto muy bajo (USD 50 - 100) para 40 videos; edición de video exigida, requisito por confirmar; 11 propuestas.",
+      "pais": "Chile",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "id": "cliente-en-workana-argentina-especialista-en-marketing-digital-y-gestion-de-redes-sociales-para-x-twitter-remoto-argenti",
+      "title": "Especialista en marketing digital y gestión de redes sociales para X (Twitter)",
+      "company": "Cliente en Workana (Argentina)",
+      "location": "Remoto, Argentina",
+      "modalidad": "remoto",
+      "sector": "redes-sociales",
+      "tipo": null,
+      "salary": "USD 50 - 100",
+      "source": "Workana",
+      "url": "https://www.workana.com/job/especialista-en-marketing-digital-y-gestion-de-redes-sociales-para-x-twitter",
+      "published_date": "2026-12-22",
+      "deadline": null,
+      "note": "Crecimiento orgánico de una marca personal en X: planificar, redactar y programar contenidos diarios y optimizar el perfil. Presupuesto bajo (USD 50 - 100) para publicaciones diarias; 20 propuestas.",
+      "pais": "Argentina",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "id": "cliente-en-workana-espana-estratega-y-editor-de-contenido-organico-para-instagram-reels-remoto-espana",
+      "title": "Estratega y editor de contenido orgánico para Instagram Reels",
+      "company": "Cliente en Workana (España)",
+      "location": "Remoto, España",
+      "modalidad": "remoto",
+      "sector": "redes-sociales",
+      "tipo": null,
+      "salary": "USD 1.000 - 3.000",
+      "source": "Workana",
+      "url": "https://www.workana.com/job/estratega-y-editor-de-contenido-organico-para-instagram-reels",
+      "published_date": "2026-12-22",
+      "deadline": null,
+      "note": "Estrategia y calendario de contenido orgánico en Instagram para una empresa de reformas e interiorismo de alto standing, con edición y publicación de Reels y dirección al equipo de grabación. La edición de video es parte central, requisito por confirmar; 22 propuestas.",
+      "pais": "España",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "id": "cliente-en-workana-chile-estrategia-y-optimizacion-de-redes-sociales-y-networking-para-negocios-remoto-chile",
+      "title": "Estrategia y optimización de redes sociales y networking para negocios",
+      "company": "Cliente en Workana (Chile)",
+      "location": "Remoto, Chile",
+      "modalidad": "remoto",
+      "sector": "marca-contenido",
+      "tipo": "proyecto",
+      "salary": "USD 100 - 250",
+      "source": "Workana",
+      "url": "https://www.workana.com/job/estrategia-y-optimizacion-de-redes-sociales-y-networking-para-negocios",
+      "published_date": "2026-12-22",
+      "deadline": null,
+      "note": "Auditoría de perfiles, estrategia de comunicación y posicionamiento para generar alianzas y oportunidades comerciales, y optimización de perfiles profesionales. Encaja con posicionamiento de marca; 40 propuestas, presupuesto bajo.",
+      "pais": "Chile",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "id": "cliente-en-workana-espana-consultoria-estrategica-de-contenido-y-direccion-creativa-para-marca-de-moda-remoto-espana",
+      "title": "Consultoría estratégica de contenido y dirección creativa para marca de moda",
+      "company": "Cliente en Workana (España)",
+      "location": "Remoto, España",
+      "modalidad": "remoto",
+      "sector": "marca-contenido",
+      "tipo": "proyecto",
+      "salary": "USD 50 - 100",
+      "source": "Workana",
+      "url": "https://www.workana.com/job/consultoria-estrategica-de-contenido-y-direccion-creativa-para-marca-de-moda",
+      "published_date": "2026-12-22",
+      "deadline": null,
+      "note": "Una sesión de consultoría por videollamada de 60 a 90 minutos para revisar la estrategia de contenido de una marca de indumentaria antes del lanzamiento; no incluye gestión de redes. Pago bajo para consultoría experta; 17 propuestas.",
+      "pais": "España",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
+    {
+      "id": "northern-ads-agencia-de-madrid-via-workana-especialista-en-meta-ads-para-campanas-locales-en-facebook-e-instagram-remoto",
+      "title": "Especialista en Meta Ads para campañas locales en Facebook e Instagram",
+      "company": "Northern Ads (agencia de Madrid, vía Workana)",
+      "location": "Remoto, España",
+      "modalidad": "remoto",
+      "sector": "pauta-digital",
+      "tipo": "recurrente",
+      "salary": "USD 15 - 45",
+      "source": "Workana",
+      "url": "https://www.workana.com/job/especialista-en-meta-ads-para-campanas-locales-en-facebook-e-instagram",
+      "published_date": "2026-12-22",
+      "deadline": null,
+      "note": "Colaboración estable con una agencia: instalar píxel de Meta, configurar cuenta publicitaria y montar la primera campaña local para una academia en Madrid. Presupuesto muy bajo (USD 15 - 45); pregunta si puede trabajar en horario de España, requisito por confirmar; 36 propuestas.",
+      "pais": "España",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "new"
+    },
     {
       "id": "cliente-en-workana-colombia-gestion-de-redes-sociales-y-creacion-de-videos-para-facebook-y-tiktok-remoto-colombia",
       "title": "Gestión de redes sociales y creación de videos para Facebook y Tiktok",
@@ -19,7 +133,7 @@
       "pais": "Colombia",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "cliente-en-workana-espana-gestion-mensual-de-instagram-con-ia-y-diseno-de-material-audiovisual-corporativo-remoto-espana",
@@ -38,7 +152,7 @@
       "pais": "España",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "cliente-en-workana-chile-diseno-de-creativos-publicitarios-editables-en-canva-para-meta-ads-y-banners-web-remoto-chile",
@@ -57,7 +171,7 @@
       "pais": "Chile",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "cliente-en-workana-gestion-y-optimizacion-de-campanas-de-publicidad-en-redes-sociales-para-curso-online-remoto",
@@ -76,7 +190,7 @@
       "pais": null,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "cliente-en-workana-espana-community-manager-a-20-horas-semanales-para-gestion-de-3-marcas-en-instagram-remoto-espana",
@@ -189,7 +303,7 @@
       "note": "Contenido en español para Facebook, Instagram y TikTok, piezas, videos cortos y apoyo en campañas de bajo presupuesto; pide Canva, CapCut y Meta Ads, horario flexible y colaboración a largo plazo. Presupuesto muy bajo (USD 100 al mes) y 6 propuestas; prefieren a alguien de México y piden portafolio (requisito por confirmar).",
       "pais": "Estados Unidos",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -208,7 +322,7 @@
       "note": "Presencia digital de una empresa de bienes raíces en Tamaulipas: contenido, reels y campañas de pauta. Piden experiencia comprobable en el sector inmobiliario (requisito por confirmar) y ya hay 14 propuestas.",
       "pais": "México",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -419,7 +533,7 @@
       "note": "Community manager y creador de contenido para las redes de un sitio web: Reels/TikTok/Shorts, historias, estrategia de contenidos y copys; pide ejemplos de cuentas gestionadas. Presupuesto bajo (USD 50 - 100) y 28 propuestas recibidas; incluye edición de video (requisito por confirmar el nivel). Cliente publicado desde Chile.",
       "pais": "Chile",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -438,7 +552,7 @@
       "note": "Gestión de Instagram de un negocio local: historias diarias, programación de feed y reels, copys, hashtags y edición básica con material provisto; colaboración continuada a mediano o largo plazo. Presupuesto bajo (USD 50 - 100) y 29 propuestas recibidas; pide experiencia en negocios locales o retail de alimentos (requisito por confirmar).",
       "pais": "España",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -538,26 +652,6 @@
       "closed_date": "2026-12-18"
     },
     {
-      "id": "cliente-en-workana-mexico-asistente-virtual-para-gestion-de-redes-sociales-y-contenido-remoto-mexico",
-      "title": "Asistente virtual para gestión de redes sociales y contenido",
-      "company": "Cliente en Workana (México)",
-      "location": "Remoto, México",
-      "modalidad": "remoto",
-      "sector": "redes-sociales",
-      "tipo": "recurrente",
-      "salary": "USD 1.000 - 3.000",
-      "source": "Workana",
-      "url": "https://www.workana.com/job/asistente-virtual-para-gestion-de-redes-sociales-y-contenido",
-      "published_date": "2026-12-12",
-      "deadline": null,
-      "note": "Crear, programar y publicar contenido, moderar la comunidad y analizar métricas con propuestas de ajuste; pide manejo de CapCut. Advertencia: el título dice asistente virtual y el rango de presupuesto es amplio, así que conviene confirmar autonomía, horas y periodicidad (requisito por confirmar). Número de propuestas no visible.",
-      "pais": "México",
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "status": "closed",
-      "closed_date": "2026-12-15"
-    },
-    {
       "id": "cliente-en-workana-chile-creative-producer-para-gestion-de-contenido-en-instagram-y-meta-ads-remoto-chile",
       "title": "Creative Producer para Gestión de Contenido en Instagram y Meta Ads",
       "company": "Cliente en Workana (Chile)",
@@ -592,7 +686,7 @@
       "note": "Estrategia y calendario editorial mensual, copywriting, gestión de comunidad e informes mensuales de KPI; pide Canva y CapCut y 2 años de experiencia. Publicado hace 9 horas. Advertencia: 49 propuestas; requisito por confirmar: idioma de las marcas.",
       "pais": "Colombia",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -611,7 +705,7 @@
       "note": "Marca empleadora y presencia en redes para atraer postulantes (unas 8 vacantes al mes, perfiles operativos y técnicos). Publicado hace 7 horas. 14 propuestas. Alcance y duración por confirmar en la ficha.",
       "pais": "México",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -630,7 +724,7 @@
       "note": "Estrategia de marketing digital y contenidos para aumentar visibilidad y captar clientes; publicado ayer. Advertencia: presupuesto bajo (USD 100 - 250) para el alcance y 27 propuestas.",
       "pais": "Colombia",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -726,7 +820,7 @@
       "note": "Gestión mensual de redes de una plataforma de importaciones: calendario editorial, carruseles espejo LinkedIn e Instagram, Reels y TikTok, informe mensual y reuniones de seguimiento. Advertencias: presupuesto bajo (USD 100 a 250), 27 propuestas; pide experiencia B2B y LinkedIn, diseño gráfico y edición audiovisual (requisito por confirmar).",
       "pais": "Chile",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -822,7 +916,7 @@
       "note": "Relanzamiento de marca de indumentaria: propuestas de contenido, ideas de campaña y orientación para conectar con la audiencia. Publicada hace 5 días, 27 propuestas. Presupuesto bajo (USD 50 - 100).",
       "pais": "Argentina",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -880,7 +974,7 @@
       "note": "Gestión de Instagram, página de Facebook nueva, planificación de contenido, publicaciones, reels e historias y redacción; el cliente aporta el material fotográfico y audiovisual. Contratación inicial por un mes con posible continuidad. Presupuesto bajo (USD 50 - 100) y 20 propuestas.",
       "pais": "Estados Unidos",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -899,7 +993,7 @@
       "deadline": null,
       "note": "Medio tiempo remoto para una marca mexicana de bienestar: calendario mensual (5 reels y 2 carruseles por semana), guiones de reels, coordinación de voceras y chefs, publicación, impulso con Meta Ads y reporte semanal. Sin propuestas al abrir la ficha. Advertencias: pide un perfil mexicano y español mexicano natural (requisito por confirmar) y el presupuesto de USD 100 a 250 es bajo para ese volumen.",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -918,7 +1012,7 @@
       "deadline": null,
       "note": "Gestión de las redes artísticas personales de un actor y director: voz con humor sutil y registro poético, objetivo de dar a conocer su trabajo y llenar salas. Pide entender o querer aprender los códigos de las artes escénicas. 4 propuestas al abrir la ficha.",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -937,7 +1031,7 @@
       "note": "Diseño, planificación y publicación diaria de contenido orgánico (posts, historias, carruseles) con fotos reales del cliente. Encaja con grillas y carruseles en Canva. Advertencia: presupuesto muy bajo (menos de USD 50) y 30 propuestas recibidas.",
       "pais": "Argentina",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -1165,7 +1259,7 @@
       "deadline": null,
       "note": "Gestión integral enfocada en Instagram: estrategia de marca, contenido, programación, interacción y análisis. Ya tiene 42 propuestas y el aviso es genérico (tipo de contrato por confirmar).",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -1204,7 +1298,7 @@
       "deadline": null,
       "note": "Gestión de Facebook, Instagram y TikTok de tres marcas, con posts, carruseles y videos; sin atención de comentarios. Tenía 22 propuestas al revisarla; incluye landing pages para cada marca, requisito por confirmar.",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -1223,7 +1317,7 @@
       "deadline": null,
       "note": "Administración integral de páginas en Facebook, TikTok, YouTube e Instagram y creación periódica de contenido, con propuesta de ideas y formatos. 1 propuesta al momento de la revisión; plazo de entrega no definido. País del cliente no visible: confirmar idioma y mercado.",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -1262,7 +1356,7 @@
       "deadline": null,
       "note": "Colaboración mensual estable: gestión de redes, calendario de contenidos, contenidos y publicidad online. Pide autonomía e iniciativa. 42 propuestas, mucha competencia. Alcance amplio (redes, publicidad y crecimiento) para el monto: requisito por confirmar. País del cliente no visible.",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -1634,7 +1728,7 @@
       "deadline": null,
       "note": "Identidad de marca, propuesta de valor, contenido, gestión de redes y estrategia digital para un estudio nuevo. Alcance amplio, conviene acotarlo. Presupuesto no visible sin sesión; 26 propuestas.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -1673,7 +1767,7 @@
       "deadline": null,
       "note": "Campañas de Meta Ads para captar registros en una plataforma de clases de inglés y francés, con reporte semanal de inversión y costo por registro; tarifa mensual fija (monto no visible) y un mes de prueba. Pide caso de éxito en generación de leads, idealmente educación (requisito por confirmar). 38 propuestas.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     },
     {
@@ -1692,7 +1786,7 @@
       "deadline": null,
       "note": "Publicidad geolocalizada en Instagram (Meta Ads) para captar clientes cerca de un local en Asunción. Incluye notificaciones automatizadas por SMS o WhatsApp, lo que quizás excede el perfil (requisito por confirmar). Presupuesto no visible sin sesión; 10 propuestas.",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
       "status": "active"
     }
   ]
