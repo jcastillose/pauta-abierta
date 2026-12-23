@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-23",
+      "found": 73,
+      "new": 6,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (pestaña propia). Workana: abierto listado por consultas (community manager, redes sociales, branding, meta ads, relaciones públicas; últimos 3 días y 1 semana) y 11 fichas; la ficha accesible por fetch en la misma sesión sirvió, pero se obtuvo un 429 al lanzar 22 peticiones en paralelo y una ficha respondió Rechazado. Re-verificadas 20 propuestas Workana antiguas, todas abiertas. Descartadas: inmobiliaria España (inglés fluido), QWork (exige estar en México), marketing digital 6-8 horas diarias con SEO y Google Ads, diseñador creativo con Photoshop e Illustrator, diseño de etiquetas y logos (Illustrator), reclutadora y asistente administrativo (fuera de perfil), bilingüe EE.UU. (inglés). LinkedIn Chile (community manager, geoId 104621616, 39 resultados con cabecera Chile): solo jornada completa o territorial, sin freelance ni part-time. WebSearch en la nube (6 consultas): resultados de Workana marcados 'Evaluando propuestas' y fichas de Chiletrabajos sin fecha verificable, no incorporados. No se revisaron Freelancer, GetOnBoard, Laborum, Computrabajo, Indeed por tiempo. Retiradas por regla de vencimiento (1): cliente-en-workana-mexico-asistente-virtual-para-gestion-de-redes-sociales-y-contenido-remoto-mexico."
+    },
+    {
       "date": "2026-12-22",
       "found": 67,
       "new": 4,
@@ -155,5 +162,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-22 03:09"
+  "updated": "2026-12-23 03:09"
 }
