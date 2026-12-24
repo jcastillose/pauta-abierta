@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-24",
+      "found": 66,
+      "new": 2,
+      "closed": 9,
+      "note": "Navegador: Claude in Chrome (pestaña propia, sin problemas). Workana: listado vía endpoint JSON (/jobs?...&publication=1w, 17 consultas, ~106 resultados únicos; el HTML del listado por fetch no trae enlaces) y fichas por fetch secuencial. Re-verificadas 20 propuestas Workana: 19 abren; 1 devuelve 404 (productora de eventos, Argentina). Se cierran 8 más por tener más de 21 días de publicadas (26 nov a 1 dic); la etiqueta 'Abierto'/'Evaluando propuestas' de Workana no distingue antigüedad (fichas de 2016 siguen 'Abierto'). Nuevas (2): dos de Meta Ads de pequeño presupuesto. Descartadas: inmobiliaria España (inglés fluido), Meta y Google Ads con 4-6 h/semana (Google Ads requerido), media buyer escala internacional (CAPI/píxel técnico), edición de video, diseño gráfico/etiquetas, asistentes y soporte, bilingües, ofertas bajo USD 50. LinkedIn Chile (community manager freelance, geoId 104621616, 17 resultados, cabecera Chile): solo prácticas, territoriales o jornada completa; nada freelance. Chiletrabajos 3912728 (part-time moda, honorarios): publicada el 11 oct, expira 25 dic, descartada por antigüedad. GetOnBoard MATCH CM freelance: finalizado (2024). WebSearch nube (6 consultas): Workana con fichas antiguas (2016 y 2025) o ya revisadas; sin fichas nuevas verificables. No revisados por tiempo: Freelancer, Laborum, Computrabajo, Indeed, Upwork, Malt."
+    },
+    {
       "date": "2026-12-23",
       "found": 73,
       "new": 6,
@@ -162,5 +169,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-23 03:09"
+  "updated": "2026-12-24 03:11"
 }
