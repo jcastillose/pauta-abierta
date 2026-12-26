@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-26",
+      "found": 76,
+      "new": 3,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (funcionó sin abrir Chrome externo). Workana: 20 fichas vigentes re-verificadas por URL directa, todas abiertas. Búsquedas de Workana (community manager, redes sociales, branding, meta ads, relaciones públicas, comunicados de prensa, categoría marketing con 2 páginas) leídas en el navegador; el listado vía fetch no entrega tarjetas, hay que cargarlo en pestaña. Fichas nuevas abiertas: 8 (3 incluidas). Descartes: community manager inmobiliaria boutique (exige inglés fluido), identidad visual de cafetería (Illustrator y packaging como exigencia central), fundraising con catalán obligatorio y presencial en España, community manager bilingüe (inglés), ONG duelo gestacional (publicada en enero 2026, más de 21 días), edición de reels de MMA (edición de video). LinkedIn Chile (geoId 104621616, 'community manager freelance' y 'redes sociales part time', 16 y 27 resultados con cabecera Chile): todo empleo de jornada completa o práctica, sin freelance ni part-time; ninguno incluido. Chiletrabajos: fichas por URL directa abren; community manager remoto es full-time (descartado) y el part-time de contenido expiró. Get on Board: ficha de community manager freelance de 2024 finalizada. Búsqueda web en la nube: 6 consultas, solo devolvieron enlaces sin fecha o antiguos. Laborum, Computrabajo, Freelancer, Upwork y Malt no se revisaron por tiempo. Retiradas por regla de vencimiento (3): cliente-en-workana-espana-gestion-de-redes-sociales-y-estrategia-digital-en-salud-y-psicologia-remoto-espana, cliente-en-workana-irlanda-marketing-digital-y-redes-sociales-para-agencia-educativa-remoto-irlanda, cliente-en-workana-costa-rica-especialista-en-creacion-de-contenido-y-gestion-de-redes-sociales-remoto-costa-rica."
+    },
+    {
       "date": "2026-12-25",
       "found": 73,
       "new": 7,
@@ -176,5 +183,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-25 03:10"
+  "updated": "2026-12-26 03:09"
 }
