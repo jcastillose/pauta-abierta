@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-28 03:11",
+  "updated": "2026-12-29 03:07",
   "profile": "Relacionadora pública y licenciada en Relaciones Públicas, con más de 15 años en comunicación estratégica, gestión de redes sociales, contenidos y Reels, pauta en Meta Ads con reportes de KPI, prensa, alianzas con marcas y producción de eventos en los sectores social, corporativo y educativo. Busca proyectos freelance, trabajos por encargo y jornadas parciales, de preferencia remotos. Reside en Santiago.",
   "jobs": [
+    {
+      "id": "cliente-en-workana-pais-no-indicado-creador-de-contenidos-y-community-manager-con-herramientas-de-inteligencia-artificia",
+      "title": "Creador de Contenidos y Community Manager con herramientas de Inteligencia Artificial",
+      "company": "Cliente en Workana (país no indicado)",
+      "location": "Remoto",
+      "modalidad": "remoto",
+      "sector": "redes-sociales",
+      "tipo": "recurrente",
+      "salary": null,
+      "source": "Workana",
+      "url": "https://www.workana.com/job/creador-de-contenidos-y-community-manager-con-herramientas-de-inteligencia-artificial",
+      "published_date": "2026-12-28",
+      "deadline": null,
+      "note": "Empresa tecnológica (software, blockchain, agentes de IA) busca dos perfiles remotos; el de Community Manager cubre redes, copywriting e interacción con la comunidad. Honorario mensual fijo, sin horarios rígidos; monto no publicado. Advertencia: exige dominio comprobado de IA para texto, imagen y video con portafolio (requisito por confirmar) y ya tiene 57 propuestas.",
+      "pais": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "new"
+    },
+    {
+      "id": "cliente-en-workana-pais-no-indicado-especialista-en-marketing-digital-meta-ads-y-creacion-de-contenido-para-redes-social",
+      "title": "Especialista en Marketing Digital, Meta Ads y Creación de Contenido para Redes Sociales",
+      "company": "Cliente en Workana (país no indicado)",
+      "location": "Remoto",
+      "modalidad": "remoto",
+      "sector": "pauta-digital",
+      "tipo": "proyecto",
+      "salary": null,
+      "source": "Workana",
+      "url": "https://www.workana.com/job/especialista-en-marketing-digital-meta-ads-y-creacion-de-contenido-para-redes-sociales",
+      "published_date": "2026-12-28",
+      "deadline": null,
+      "note": "Florería/negocio que busca profesional o equipo con Meta Ads y creación de contenido para impulsar ventas; campañas simples. Presupuesto no publicado; plazo no definido. 25 propuestas al revisar. Incluye edición de video entre las habilidades listadas (requisito por confirmar).",
+      "pais": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "new"
+    },
+    {
+      "id": "casa-joyera-colombiana-workana-especialista-en-meta-ads-para-campanas-orientadas-a-whatsapp-joyeria-remoto-colombia",
+      "title": "Especialista en Meta Ads para campañas orientadas a Whatsapp - Joyería",
+      "company": "Casa joyera colombiana (Workana)",
+      "location": "Remoto, Colombia",
+      "modalidad": "remoto",
+      "sector": "pauta-digital",
+      "tipo": "proyecto",
+      "salary": null,
+      "source": "Workana",
+      "url": "https://www.workana.com/job/especialista-en-meta-ads-para-campanas-orientadas-a-whatsapp-joyeria",
+      "published_date": "2026-12-28",
+      "deadline": null,
+      "note": "Diseñar, configurar y optimizar campañas en Meta Ads (Facebook e Instagram) para generar conversaciones por WhatsApp; pide experiencia demostrable. Presupuesto no publicado; plazo no definido. Se leyó parcialmente la ficha: alcance y condiciones por confirmar.",
+      "pais": "Colombia",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "status": "new"
+    },
     {
       "id": "agendalibre-y-facturalibre-plataformas-chilenas-de-software-community-manager-y-creador-a-de-contenido-rostro-de-marca-s",
       "title": "Community Manager y Creador/a de Contenido, rostro de marca (solo residentes en Chile)",
@@ -19,7 +76,7 @@
       "pais": "Chile",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "cliente-en-workana-uruguay-estrategia-de-contenidos-y-desarrollo-de-comunidad-para-instagram-y-youtube-remoto-uruguay",
@@ -38,7 +95,7 @@
       "pais": "Uruguay",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "cliente-en-workana-argentina-especialista-en-meta-ads-para-configuracion-y-gestion-mensual-de-campanas-remoto-argentina",
@@ -57,7 +114,7 @@
       "pais": "Argentina",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "cliente-en-workana-pais-no-indicado-especialista-en-redes-sociales-y-captacion-de-jugadores-para-videojuego-remoto",
@@ -151,7 +208,7 @@
       "note": "Agencia de marketing médico busca quien planifique contenidos y calendarios editoriales, redacte copys y coordine diseño y audiovisual para varias marcas de salud. Pide portafolio y disponibilidad semanal. 12 propuestas. Advertencia: habla de 'incorporarse al equipo' y 'relación laboral estable, de largo plazo', así que la dedicación puede ser alta; requisito por confirmar: horas semanales compatibles con su empleo actual.",
       "pais": "México",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -170,7 +227,7 @@
       "note": "Campaña de generación de leads en Meta Ads para preventas inmobiliarias en el sureste de México y CDMX: segmentación, estructura de campaña, copys y reporte de CPL, alcance e interacción. Campañas simples. 15 propuestas. Presupuesto bajo (USD 100 - 250). Pide casos previos en inmobiliarias; requisito por confirmar.",
       "pais": "México",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -360,7 +417,7 @@
       "note": "Gestión de 4 restaurantes: 10 videos verticales mensuales por marca (40 al mes), copys y audios en tendencia para Instagram, TikTok y Facebook. Presupuesto muy bajo (USD 50 - 100) para 40 videos; edición de video exigida, requisito por confirmar; 11 propuestas.",
       "pais": "Chile",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -379,7 +436,7 @@
       "note": "Crecimiento orgánico de una marca personal en X: planificar, redactar y programar contenidos diarios y optimizar el perfil. Presupuesto bajo (USD 50 - 100) para publicaciones diarias; 20 propuestas.",
       "pais": "Argentina",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -398,7 +455,7 @@
       "note": "Estrategia y calendario de contenido orgánico en Instagram para una empresa de reformas e interiorismo de alto standing, con edición y publicación de Reels y dirección al equipo de grabación. La edición de video es parte central, requisito por confirmar; 22 propuestas.",
       "pais": "España",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -417,7 +474,7 @@
       "note": "Auditoría de perfiles, estrategia de comunicación y posicionamiento para generar alianzas y oportunidades comerciales, y optimización de perfiles profesionales. Encaja con posicionamiento de marca; 40 propuestas, presupuesto bajo.",
       "pais": "Chile",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -740,7 +797,7 @@
       "note": "Startup argentina busca presencia en redes, reconocimiento de marca y captación de usuarios con contenido y Meta Ads. Ya tiene 34 propuestas; carga horaria por confirmar.",
       "pais": "Argentina",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -779,7 +836,7 @@
       "note": "Auditoría y reestructuración de un perfil de LinkedIn y contenido estratégico de marca personal. Presupuesto bajo (USD 50 - 100) y 27 propuestas.",
       "pais": "España",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -841,26 +898,6 @@
       "status": "active"
     },
     {
-      "id": "diocesis-de-rancagua-serenidad-especialista-en-marketing-digital-freelance-remoto-chile",
-      "title": "Especialista en Marketing Digital Freelance",
-      "company": "Diócesis de Rancagua (Serenidad)",
-      "location": "Remoto, Chile",
-      "modalidad": "remoto",
-      "sector": "pauta-digital",
-      "tipo": "part-time",
-      "salary": null,
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/4502050772/",
-      "published_date": null,
-      "deadline": null,
-      "note": "Freelance remoto no exclusivo de 2 a 5 horas semanales, compatible con un empleo de jornada completa, mínimo seis meses; foco en campañas Meta Ads para servicios funerarios, con honorarios más posibles incentivos por desempeño (monto no publicado). Pide una o más de: Meta Ads, Google Ads, SEO o web (requisito por confirmar) y que cada postulante cree sus gráficas y videos con IA. Solo personas naturales. 1 postulante al momento de revisar.",
-      "pais": "Chile",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "status": "closed",
-      "closed_date": "2026-12-21"
-    },
-    {
       "id": "cliente-en-workana-chile-gestion-integral-de-redes-sociales-y-creacion-de-videos-remoto-chile",
       "title": "Gestión integral de redes sociales y creación de videos",
       "company": "Cliente en Workana (Chile)",
@@ -914,7 +951,7 @@
       "note": "Gestión de la cuenta de psicología y bienestar: estudio de audiencia, planificación y publicación de contenido, comunidad y análisis de resultados; incluye edición de videos cortos (formato Reels). Presupuesto bajo (USD 100-250) y 20 propuestas recibidas; publicada hace unas horas, sin fecha exacta; requisito de experiencia por confirmar.",
       "pais": "Colombia",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -933,7 +970,7 @@
       "note": "Textos de stories y contenidos para la marca personal de una escuela online de desarrollo personal (más de 240.000 seguidores en Instagram), con lanzamientos por webinar. Texto orientado a venta de formación; 25 propuestas; publicada hace 3 días según el listado, sin fecha exacta; dedicación y horas por confirmar.",
       "pais": "España",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1142,7 +1179,7 @@
       "note": "Administración y estrategia de Facebook, Instagram y TikTok y calendario mensual para captar prospectos de un despacho contable y fiscal. Advertencias: presupuesto bajo (USD 100 a 250), 32 propuestas; pide conocer el mercado mexicano y el alcance incluye un sitio web integrado con WhatsApp (requisito por confirmar).",
       "pais": "México",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1218,7 +1255,7 @@
       "note": "Calendario semanal de contenidos, publicaciones e interacción con fans para crecer seguidores y reproducciones de una banda; encaja con gestión de comunidades. 15 propuestas al momento de leerla (publicada hace unas 8 horas). Requisito por confirmar: conocimiento del sector musical.",
       "pais": "Argentina",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1371,7 +1408,7 @@
       "deadline": null,
       "note": "Proyecto deportivo, cliente en Chile: piezas audiovisuales semanales y administración de redes. 13 propuestas en Workana. Incluye producir y editar video: requisito por confirmar.",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1390,7 +1427,7 @@
       "deadline": null,
       "note": "Gestión de redes y creación de contenido para proyecto musical. Presupuesto bajo (USD 50 - 100); 15 propuestas en Workana.",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1409,7 +1446,7 @@
       "deadline": null,
       "note": "Estrategia y gestión de redes para emprendimiento de personalización con IA, colaboración remota. Presupuesto bajo (USD 50 - 100); 19 propuestas en Workana.",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1428,7 +1465,7 @@
       "deadline": null,
       "note": "Gestión de Instagram y Facebook de un proyecto literario con estética victoriana: carruseles, imágenes, edición de Reels, copys en español, programación y promoción de artículos en Substack. 27 propuestas. Plazo no definido. Pide sensibilidad artística y afinidad con la estética gótica: requisito por confirmar.",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1447,7 +1484,7 @@
       "deadline": null,
       "note": "Dos cuentas de Instagram: Reels y carruseles con subtítulos y portadas, historias diarias, medición de rendimiento. Presupuesto bajo (USD 100 - 250) y 29 propuestas. Incluye edición puntual de audios para Spotify y carga de newsletters en GoHighLevel: requisito por confirmar.",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1466,7 +1503,7 @@
       "deadline": null,
       "note": "Acompañamiento continuo de una profesional de salud mental: campañas Meta Ads para Colombia y EE. UU., estrategia de Instagram y Facebook, embudos y landing con Hotmart, perfil de LinkedIn y blog. Reuniones semanales por videollamada. 15 propuestas. Embudos de venta y landing con Hotmart: requisito por confirmar.",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1485,7 +1522,7 @@
       "deadline": null,
       "note": "Estrategia de lanzamiento y gestión continua de Facebook, Instagram y TikTok con creación de contenido para una marca que abre en EE. UU. 20 propuestas. Pide conocimiento del mercado hispano de EE. UU.: requisito por confirmar.",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
       "status": "active"
     },
     {
@@ -1722,106 +1759,6 @@
       "last_seen": "2026-12-20",
       "status": "closed",
       "closed_date": "2026-12-24"
-    },
-    {
-      "id": "cliente-en-workana-estrategia-y-creacion-de-contenido-para-lanzamiento-de-marca-de-skincare-en-redes-sociales-remoto",
-      "title": "Estrategia y Creación de Contenido para Lanzamiento de Marca de Skincare en Redes Sociales",
-      "company": "Cliente en Workana",
-      "location": "Remoto",
-      "pais": null,
-      "modalidad": "remoto",
-      "sector": "redes-sociales",
-      "tipo": "recurrente",
-      "salary": "USD 100 - 250",
-      "source": "Workana",
-      "url": "https://www.workana.com/job/estrategia-y-creacion-de-contenido-para-lanzamiento-de-marca-de-skincare-en-redes-sociales",
-      "published_date": "2026-11-25",
-      "deadline": null,
-      "note": "Estrategia inicial, calendario mensual, 2 publicaciones semanales y piezas gráficas para una marca de skincare que lanza en Estados Unidos en marzo de 2027. Un mes de prueba con posible continuidad. 19 propuestas al verificar. Requisito por confirmar: idioma del contenido (mercado estadounidense, posiblemente en inglés).",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
-      "status": "closed",
-      "closed_date": "2026-12-21"
-    },
-    {
-      "id": "cliente-en-workana-desarrollo-de-plan-de-marketing-estrategico-b2b-para-pyme-de-it-remoto",
-      "title": "Desarrollo de Plan de Marketing Estratégico B2B para Pyme de IT",
-      "company": "Cliente en Workana",
-      "location": "Remoto",
-      "pais": null,
-      "modalidad": "remoto",
-      "sector": "marca-contenido",
-      "tipo": "proyecto",
-      "salary": "USD 1.000 - 3.000",
-      "source": "Workana",
-      "url": "https://www.workana.com/job/desarrollo-de-plan-de-marketing-estrategico-b2b-para-pyme-de-it",
-      "published_date": "2026-11-25",
-      "deadline": null,
-      "note": "Plan de marketing integral para una pyme tecnológica: propuesta de valor, canales, tácticas y métricas. Proyecto grande y mejor pagado, pero exige experiencia comprobable en marketing B2B (requisito por confirmar). 33 propuestas al verificar.",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
-      "status": "closed",
-      "closed_date": "2026-12-21"
-    },
-    {
-      "id": "cliente-en-workana-diseno-de-branding-y-plantillas-profesionales-para-instagram-de-marca-personal-remoto",
-      "title": "Diseño de Branding y Plantillas Profesionales para Instagram de Marca Personal",
-      "company": "Cliente en Workana",
-      "location": "Remoto",
-      "pais": null,
-      "modalidad": "remoto",
-      "sector": "marca-contenido",
-      "tipo": "proyecto",
-      "salary": "USD 100 - 250",
-      "source": "Workana",
-      "url": "https://www.workana.com/job/diseno-de-branding-y-plantillas-profesionales-para-instagram-de-marca-personal",
-      "published_date": "2026-11-25",
-      "deadline": null,
-      "note": "Identidad visual, manual de marca y plantillas editables para posts, stories y reels de una marca personal. Pide diseñador gráfico o especialista en branding: requisito por confirmar si basta con Canva. 47 propuestas al verificar.",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-17",
-      "status": "closed",
-      "closed_date": "2026-12-21"
-    },
-    {
-      "id": "cliente-en-workana-estrategia-de-meta-ads-para-impulsar-inscripciones-a-carrera-en-parejas-remoto",
-      "title": "Estrategia de Meta Ads para Impulsar Inscripciones a Carrera en Parejas",
-      "company": "Cliente en Workana",
-      "location": "Remoto",
-      "pais": null,
-      "modalidad": "remoto",
-      "sector": "pauta-digital",
-      "tipo": "proyecto",
-      "salary": "USD 50 - 100",
-      "source": "Workana",
-      "url": "https://www.workana.com/job/estrategia-de-meta-ads-para-impulsar-inscripciones-a-carrera-en-parejas",
-      "published_date": "2026-11-25",
-      "deadline": null,
-      "note": "Diseño, implementación y monitoreo de una campaña de Meta Ads para captar inscripciones: creatividades, segmentación, pujas y optimización. Presupuesto bajo (USD 50 - 100). 7 propuestas al verificar.",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-12-17",
-      "status": "closed",
-      "closed_date": "2026-12-21"
-    },
-    {
-      "id": "cliente-en-workana-especialista-en-meta-ads-para-impulsar-ventas-de-carpinteria-y-herrajes-remoto",
-      "title": "Especialista en Meta Ads para Impulsar Ventas de Carpintería y Herrajes",
-      "company": "Cliente en Workana",
-      "location": "Remoto",
-      "pais": null,
-      "modalidad": "remoto",
-      "sector": "pauta-digital",
-      "tipo": "proyecto",
-      "salary": "USD 250 - 500",
-      "source": "Workana",
-      "url": "https://www.workana.com/job/especialista-en-meta-ads-para-impulsar-ventas-de-carpinteria-y-herrajes",
-      "published_date": "2026-11-24",
-      "deadline": null,
-      "note": "Campañas en Facebook e Instagram para aumentar solicitudes de cotización de una carpintería, con clientes particulares y del rubro construcción. Requisito por confirmar: país del cliente y duración. 35 propuestas al verificar.",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-12-17",
-      "status": "closed",
-      "closed_date": "2026-12-21"
     },
     {
       "id": "cliente-en-workana-gestion-integral-de-redes-sociales-para-marca-de-cosmeticos-profesionales-beauty-remoto",
