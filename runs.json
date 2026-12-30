@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-30",
+      "found": 87,
+      "new": 3,
+      "closed": 1,
+      "note": "Navegador: Claude in Chrome (sin abrir Chrome externo). Workana: 20 fichas más antiguas re-verificadas por URL directa; 18 abren y siguen en 'Evaluando propuestas', 1 (diseño gráfico de 5 publicaciones) figura 'Finalizado' y se cierra, 1 (videos reels y diseños para productos) devuelve 403 también hoy y queda sin tocar. Listados de Workana leídos en pestaña (últimos 3 días): community manager, redes sociales, branding, meta ads, relaciones públicas (0 resultados); 7 fichas nuevas abiertas, 3 incluidas. Descartes: CM para agente de seguros de EE.UU. (el contenido busca reclutar agentes para su equipo, riesgo de esquema multinivel y pago USD 150-250), asesor de comunidades Skool (exige comunidad propia comprobable), Meta Ads para productora audiovisual (menos de USD 50), growth marketer IA (contenido en inglés y francés), diseño gráfico, branding visual y edición de video como foco, asistente virtual. LinkedIn Chile (geoId 104621616, cabecera Chile, sin filtros extra; consultas 'community manager freelance' y 'redes sociales part time', 33 resultados): todo jornada completa, prácticas o agencias, nada incluido. Chiletrabajos: la ficha community manager remoto 3946515 es full-time (descartada); Computrabajo: la ficha 'Community Manager Freelance' ya no existe (redirige al listado). Nube: 6 consultas web (community manager freelance, redes part time Santiago, relacionadora pública ONG, meta ads freelance, chiletrabajos part time, trabajo.org); solo devolvieron fichas de Workana y Chiletrabajos ya vistas o full-time, perfiles de LinkedIn y listados sin ficha vigente aplicable. No se revisaron Laborum, Freelancer, GetOnBoard, Indeed, Upwork ni Malt. Fechas límite null: las fuentes no las declaran; la fecha de publicación de la ficha SMM más video quedó null por no haberse leído la fecha exacta. Retiradas por regla de vencimiento (6): agonia-prod-especialista-en-comunicacion-y-creacion-de-contenido-para-productora-de-eventos-remoto-argentina, cliente-en-workana-gestion-integral-de-redes-sociales-para-marca-de-cosmeticos-profesionales-beauty-remoto, cliente-en-workana-creacion-y-estrategia-de-perfil-de-instagram-para-coach-deportivo-remoto, cliente-en-workana-estrategia-y-gestion-de-redes-sociales-para-lanzamiento-de-novela-de-ciencia-ficcion-remoto, cliente-en-workana-asesoramiento-estrategico-para-redes-sociales-personales-remoto, cliente-en-workana-creacion-de-contenido-para-redes-sociales-posts-para-creadores-de-contenido-remoto."
+    },
+    {
       "date": "2026-12-29",
       "found": 85,
       "new": 3,
@@ -204,5 +211,5 @@
       "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-29 03:07"
+  "updated": "2026-12-30 03:10"
 }
