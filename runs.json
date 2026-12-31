@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2026-12-31",
+      "found": 91,
+      "new": 4,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin abrir Chrome externo). Workana: 20 fichas más antiguas re-verificadas por fetch desde la pestaña; 19 abren y siguen en 'Evaluando propuestas', 1 (videos reels y diseños para productos) devuelve 403 y queda sin tocar. Listados Workana (últimos 3 días) leídos para 'community manager', 'redes sociales', y rastreo de enlaces de 'branding', 'meta ads', 'relaciones públicas' (vacíos o bloqueados por verificación 'Un momento' al final); 4 fichas nuevas incluidas. Descartes: asistente virtual (atención al cliente), Skool (ya descartada antes), 'El Gancho' (metas de visualizaciones, pago ligado a resultados no claro), diseño de flyer, diseñador con IA, Shopify, guionista YouTube, reels para negocio local en California (ya registrado). LinkedIn Chile (geoId 104621616, cabecera Chile, sin filtros extra; 'community manager freelance' 11 resultados, 'relaciones públicas part time' 10): solo prácticas, jornada completa o cargos presenciales de otras regiones; nada incluido. Nube: 3 consultas web; los resultados no traen fecha ni estado verificable, no se incorporó nada. No se revisaron Laborum, Freelancer, GetOnBoard, Computrabajo, Chiletrabajos, Indeed, Upwork ni Malt; la búsqueda en la nube hizo menos de 6 consultas. El presupuesto y país del cliente de Workana solo se leen en las tarjetas del listado, no en la ficha sin sesión."
+    },
+    {
       "date": "2026-12-30",
       "found": 87,
       "new": 3,
@@ -202,14 +209,7 @@
       "new": 4,
       "closed": 3,
       "note": "Ejecución anterior (resumen): Workana funcionó por navegación; re-verificadas 33 de 36."
-    },
-    {
-      "date": "2026-12-02",
-      "found": 36,
-      "new": 3,
-      "closed": 0,
-      "note": "Ejecución anterior (resumen): Workana funcionó con fetch JSON."
     }
   ],
-  "updated": "2026-12-30 03:10"
+  "updated": "2026-12-31 03:07"
 }
