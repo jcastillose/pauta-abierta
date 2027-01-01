@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2027-01-01",
+      "found": 94,
+      "new": 6,
+      "closed": 3,
+      "note": "Navegador: Claude in Chrome (Workana leído en vivo; el listado se renderiza dinámicamente). Re-verificadas 20 (17 abiertas; 3 cerradas: 2 con 'Acceso Rechazado' 403 persistente y 1 'Finalizado'). Workana: 8 búsquedas (community manager, redes sociales, branding, meta ads, relaciones públicas, comunicados de prensa, eventos) con filtro última semana; 13 fichas nuevas revisadas, 6 incorporadas. Descartadas: identidad visual pastelería (logo vectorial, USD <50), festival masivo (project manager de 18 escenarios), pauta B2B CABA (Google Ads central), El Gancho (pago ligado a resultados), estrategia marca personal (embudos técnicos). LinkedIn, Freelancer, GetOnBoard, Laborum, Computrabajo, Chiletrabajos, Indeed y búsqueda en nube no se revisaron en esta ejecución por tiempo. Retiradas por regla de vencimiento (9): cliente-en-workana-argentina-especialista-en-comunicacion-y-creacion-de-contenido-para-productora-de-eventos-remoto-arge, cliente-en-workana-mexico-especialista-en-estrategia-digital-y-contenido-para-crecimiento-de-centro-de-psicologia-remoto, cliente-en-workana-argentina-socio-estrategico-de-marketing-digital-para-artista-musical-independiente-remoto-argentina, cliente-en-workana-argentina-experto-en-meta-ads-para-e-commerce-de-ropa-premium-estrategia-y-optimizacion-remoto-argent, cliente-en-workana-peru-estrategia-de-contenidos-y-gestion-de-campanas-meta-ads-para-lanzamiento-de-marca-remoto-peru, cliente-en-workana-creacion-de-contenido-para-redes-sociales-de-restaurante-de-mariscos-remoto, cliente-en-workana-creacion-y-gestion-de-contenido-para-redes-sociales-de-emprendimiento-local-remoto, cliente-en-workana-gestion-de-redes-sociales-para-promocion-de-taller-psicologico-remoto, cliente-en-workana-experto-en-meta-ads-para-gestion-y-optimizacion-de-campanas-digitales-en-espana-remoto."
+    },
+    {
       "date": "2026-12-31",
       "found": 91,
       "new": 4,
@@ -202,14 +209,7 @@
       "new": 5,
       "closed": 0,
       "note": "Navegador: Claude in Chrome (Browser 1, elegido por ser el primero de la lista, sin indicador inUse; pestaña cerrada al terminar). Re-verificadas 19 de 20 vigentes con fetch desde la pestaña de Workana: todas abren y siguen abiertas; la de marca personal de consultora sigue devolviendo 403 (sin tocar). Workana FUNCIONÓ: fetch con X-Requested-With y Accept JSON a /jobs?language=es&publication=1w&query=<consulta> (consultas: community manager, redes sociales, branding, relaciones publicas, meta ads, marketing digital, comunicados de prensa, instagram, contenido, reels) devuelve JSON con presupuesto, propuestas, país y antigüedad; las fichas /job/<slug> abren sin sesión pero no muestran presupuesto. Fichas abiertas: 5 incluidas desde el listado JSON. Descartes: edición de reels y videos, diseño de logotipos e identidad visual, ilustración, comerciales B2B, Meta Ads con presupuesto bajo o de e-commerce, trafficker jr a tiempo completo, SEO, agencia o equipo para academia online, landing page de SaaS, comunicador de evento presencial en el extranjero. Sin publish date exacta: published_date queda null. LinkedIn, Laborum, Computrabajo, Chiletrabajos, Freelancer, GetOnBoard, Indeed, Upwork, Malt y la búsqueda en la nube no se revisaron por tiempo en esta ejecución."
-    },
-    {
-      "date": "2026-12-03",
-      "found": 37,
-      "new": 4,
-      "closed": 3,
-      "note": "Ejecución anterior (resumen): Workana funcionó por navegación; re-verificadas 33 de 36."
     }
   ],
-  "updated": "2026-12-31 03:07"
+  "updated": "2027-01-01 03:09"
 }
