@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "date": "2027-01-02",
+      "found": 96,
+      "new": 2,
+      "closed": 0,
+      "note": "Navegador: Claude in Chrome (sin necesidad de abrir Chrome). Workana funcionó: listado /jobs?language=es&publication=1w&query=<consulta> (tras una pantalla de espera de unos segundos) y fichas /job/<slug> leídas con fetch desde la propia pestaña; consultas revisadas: community manager, redes sociales, branding. Re-verificadas 20 fichas (las de last_seen más antiguo): las 20 siguen abiertas. Nuevas: 2. Descartadas: gira de ballet (exige Google Ads avanzado), joyería (aviso en inglés), branding ropa infantil y diseñador de correos (diseño gráfico avanzado), editores de video, reclutadora y ventas. LinkedIn (community manager freelance, geoId Chile, 15 resultados) cargó bien con cabecera Chile, pero solo trajo prácticas, jornadas completas, cargos territoriales y un aviso remoto pagado por hora sin cliente claro: 0 incorporadas. No se revisaron Freelancer, GetOnBoard, Laborum, Computrabajo, Chiletrabajos ni la búsqueda en la nube por falta de tiempo; consultas de Workana para relaciones públicas y comunicados de prensa quedaron sin revisar."
+    },
+    {
       "date": "2027-01-01",
       "found": 94,
       "new": 6,
@@ -202,14 +209,7 @@
       "new": 1,
       "closed": 0,
       "note": "Navegador: Claude in Chrome (única pestaña, cerrada al terminar). Re-verificadas 19 vigentes (17 de Workana por fetch de ficha, 1 de LinkedIn y 1 de Chiletrabajos por navegación): todas abren y siguen abiertas; la de marca personal de consultora sigue en 403 (sin tocar). Workana: el fetch JSON a /jobs funcionó al inicio pero tras unas 30 consultas seguidas Cloudflare devolvió 429 (Just a moment); se recuperó navegando a la página de búsqueda y extrayendo .project-item del DOM (consultas: community manager, redes sociales, relaciones publicas, branding, meta ads; 1 página cada una). Las fichas /job/<slug> abren por fetch, pero con el slug completo (truncarlo da 404). LinkedIn: búsqueda 'community manager freelance' con geoId 104621616 y f_TPR=r604800 cargó con cabecera Chile y 13 resultados, todos de jornada completa, prácticas o fuera de perfil, ninguno incluido. Nube: 2 consultas WebSearch devolvieron fichas antiguas de Chiletrabajos y Workana en 'Evaluando propuestas' (no verificadas, descartadas). Descartes Workana: gastronomía (presencial en Ciudad de México), Meta Ads con presupuesto bajo, de resultados o de tiempo completo, diseño gráfico, logotipos y packaging, ilustración, edición de video, comerciales B2B, contenido en inglés, ya existentes. Laborum, Computrabajo, Freelancer, GetOnBoard, Indeed, Upwork y Malt no se revisaron por tiempo. Retiradas por regla de vencimiento (1): cliente-en-workana-chile-busqueda-de-productor-de-marketing-influencers-en-santiago-remoto-o-presencial-en-santiago."
-    },
-    {
-      "date": "2026-12-04",
-      "found": 42,
-      "new": 5,
-      "closed": 0,
-      "note": "Navegador: Claude in Chrome (Browser 1, elegido por ser el primero de la lista, sin indicador inUse; pestaña cerrada al terminar). Re-verificadas 19 de 20 vigentes con fetch desde la pestaña de Workana: todas abren y siguen abiertas; la de marca personal de consultora sigue devolviendo 403 (sin tocar). Workana FUNCIONÓ: fetch con X-Requested-With y Accept JSON a /jobs?language=es&publication=1w&query=<consulta> (consultas: community manager, redes sociales, branding, relaciones publicas, meta ads, marketing digital, comunicados de prensa, instagram, contenido, reels) devuelve JSON con presupuesto, propuestas, país y antigüedad; las fichas /job/<slug> abren sin sesión pero no muestran presupuesto. Fichas abiertas: 5 incluidas desde el listado JSON. Descartes: edición de reels y videos, diseño de logotipos e identidad visual, ilustración, comerciales B2B, Meta Ads con presupuesto bajo o de e-commerce, trafficker jr a tiempo completo, SEO, agencia o equipo para academia online, landing page de SaaS, comunicador de evento presencial en el extranjero. Sin publish date exacta: published_date queda null. LinkedIn, Laborum, Computrabajo, Chiletrabajos, Freelancer, GetOnBoard, Indeed, Upwork, Malt y la búsqueda en la nube no se revisaron por tiempo en esta ejecución."
     }
   ],
-  "updated": "2027-01-01 03:09"
+  "updated": "2027-01-02 03:07"
 }
